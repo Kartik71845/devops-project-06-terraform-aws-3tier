@@ -1,0 +1,8 @@
+.terraform.lock.hcl
+terraform-key-new
+terraform-key-new.pub
+terraform.tfstate
+.gitignore
+.terraform/providers/registry.terraform.io/hashicorp/aws/6.25.0/windows_386/LICENSE.txt
+terraform.tfstate.backup
+.terraform/providers/registry.terraform.io/hashicorp/aws/6.25.0/windows_386/terraform-provider-aws_v6.25.0_x5.exe
