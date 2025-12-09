@@ -134,20 +134,15 @@ This enforces strict **Web → App → Database** traffic flow.
 ## Deployment Using Terraform
 
 ### Initialize
-```bash
+
 terraform init
-Plan
-bash
-Copy code
+
 terraform plan
-Apply
-bash
-Copy code
+
 terraform apply
-Destroy
-bash
-Copy code
+
 terraform destroy
+
 Key Highlights
 Fully automated infrastructure using Terraform
 
